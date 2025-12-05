@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Para mi Shiki <3 ❤</title>
+
+<!-- ESTILOS -->
+<style>
+    body{
+        background: #d27dbd;
+        font-family: Arial;
+        margin:0;
+        text-align:center;
+        overflow:hidden;
+    }
+
+    h1{
+        color:#e91652;
+        font-size:35px;
+        margin-top:40px;
+        animation: latido 1.5s infinite;
+    }
+
+    @keyframes latido{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.12);}
+        100%{transform:scale(1);}
+    }
+
+    .frase{
+        margin-top:20px;
+        font-size:24px;
+        color:#860326;
+        font-weight:bold;
+        animation: aparecer 2s ease forwards;
+        opacity:0;
+    }
+
+    @keyframes aparecer{
+        to{opacity:1;}
+    }
+
+    .corazones{
+        position:absolute;
+        left:0; top:0;
+        width:100%; height:100%;
+        pointer-events:none;
+    }
+
+    .corazon{
+        position:absolute;
+        color:#ff4f7a;
+        font-size:25px;
+        animation: caer 5s linear infinite;
+    }
+
+    @keyframes caer{
+        0%{transform:translateY(-50px) rotate(0deg);}
+        100%{transform:translateY(800px) rotate(360deg);}
+    }
+
+    .gato{
+        font-size:50px;
+        animation: saltar 2s infinite;
+        margin-top:20px;
+    }
+
+    @keyframes saltar{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-20px);}
+    }
+
+    /* 💕 ANIMACIÓN DEL STICKER DE GATITOS */
+    .sticker{
+        margin-top: 15px;
+        animation: subir 2s infinite alternate ease-in-out;
+    }
+
+    .sticker img{
+        width: 200px;
+        border-radius:15px;
+    }
+
+    @keyframes subir{
+        from { transform: translateY(0px); }
+        to { transform: translateY(-12px); }
+    }
+
+.mensaje-largo{
+    max-width: 85%;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #160108;
+    background: rgba(255, 240, 250, 0.45);
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    animation: aparecer 2.5s ease forwards;
+    opacity:0;
+}
+</style>
+
+</head>
+<body>
+
+<h1>PARA MI SHIKII &lt;3</h1>
+</div>
+
+<div class="gato">🐱💞</div>
+<!-- FRASES -->
+<div class="mensaje-largo">
+Shikii... a veces pienso cómo algo que empezó tan simple, tan tranquilo, tan como “dos personas hablando”, terminó convirtiéndose en esto tan bonito entre tú y yo...  nunca imaginé que una amistad así, sin planearlo iba a volverse algo que me haga sonreír tanto todos los días
+<br><br>
+Y aunque estemos lejos, aunque no podamos vernos, la distancia no nos ha impedido sentirnos cerca..  
+tú y yo hemos creado algo que no necesita abrazos para sentirse real, porque lo que tenemos se siente en cada palabra, en cada “buenos días” y en cada “te amo” que sale tan natural
+<br><br>
+A veces, asi nomas pienso en tus palabras y en lo bonito que se siente todo lo que compartimos :3....
+Me encanta cómo eres…  
+Me encanta cómo me hablas…  
+Y me encanta cómo me haces sentir incluso desde tan lejos <br><br>
+Gracias por este primer mes.. por cada día, por cada momento bonito que compartimos..  
+Gracias por quererme como lo haces, por cuidarme y por hacerme sentir que a pesar de todo, somos tú y yo... siempre tú y yo, mi amooor<br><br>
+Quiero seguir contigo, Shiki..
+Seguir creciendo, seguir riéndonos, seguir queriéndonos así, sin miedo y sin dudas..  
+La distancia no nos va a detener, porque cuando dos personas quieren estar juntas, encuentran la forma..<br><br>
+Me encanta cuando hacemos lo de pedir deseo, porque sin querer,siempre termino deseando algo bonito para ti, para nosotros doss..
+Nunca olvides que te amo mucho, mi bebe shikitoo...  
+Por este mes y por todos los que vengan 💗✨
+</div>
+
+<!-- LLUVIA -->
+<div class="corazones" id="lluvia"></div>
+
+<!-- LLUVIA DE CORAZONES -->
+<script>
+function crearCorazon() {
+    const corazon = document.createElement("div");
+    corazon.classList.add("corazon");
+    corazon.innerHTML = "❤";
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.animationDuration = (3 + Math.random() * 4) + "s";
+    document.getElementById("lluvia").appendChild(corazon);
+    setTimeout(() => { corazon.remove(); }, 5000);
+}
+setInterval(crearCorazon, 300);
+</script>
+
+<!-- LLUVIA DE “TE AMOOO” -->
+<script>
+function crearTeAmo() {
+    const texto = document.createElement("div");
+    texto.classList.add("corazon");
+    texto.innerHTML = "Te amoooo";
+    texto.style.left = Math.random() * 100 + "vw";
+    texto.style.fontSize = "22px";
+    texto.style.color = "#ff1f5b";
+    texto.style.animationDuration = (3 + Math.random() * 4) + "s";
+    document.getElementById("lluvia").appendChild(texto);
+    setTimeout(() => { texto.remove(); }, 5000);
+}
+setInterval(crearTeAmo, 600);
+</script>
+
+</body>
+</html>
